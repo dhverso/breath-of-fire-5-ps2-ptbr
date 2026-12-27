@@ -53,4 +53,4 @@ body:
     id: plataforma
     attributes:
       label: Onde você joga
-      placeholder: "PCSX2 no PC"
+      placeholder: "PCSX2 ou recomp"

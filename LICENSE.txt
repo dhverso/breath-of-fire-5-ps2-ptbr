@@ -1,4 +1,4 @@
-Breath of Fire: Dragon Quarter (PS2) — Tradução PT-BR
+Breath of Fire: Dragon Quarter (PS2 e PC) — Tradução PT-BR
 Termos de uso
 
 1. Esta tradução é feita por fãs, gratuita e sem fins lucrativos. Ela não tem nenhuma ligação com a CAPCOM, a Sony ou
@@ -10,8 +10,8 @@ Termos de uso
    - não distribua o jogo nem arquivos originais dele;
    - mantenha os créditos e este aviso ao redistribuí-la.
 
-3. Para usar a tradução, é preciso ter a sua própria cópia do jogo original (PS2, versão europeia). O pacote
-   contém só as diferenças da tradução e não funciona sem o jogo.
+3. Para usar a tradução, é preciso ter a sua própria cópia do jogo original (PS2, versão europeia ou, no
+   recomp de PC, americana). O pacote contém só as diferenças da tradução e não funciona sem o jogo.
 
 4. Breath of Fire: Dragon Quarter e todos os nomes, marcas, personagens e conteúdos do jogo pertencem aos seus donos (© CAPCOM).
 
