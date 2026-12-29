@@ -22,8 +22,8 @@ fim desta página).*
 
 | | |
 |---|---|
-| ![Escolha de idioma](imagens/fotos/07.jpg) | ![Tela inicial](imagens/fotos/01.jpg) |
-| Escolha de idioma | Tela inicial |
+| ![Tela inicial](imagens/fotos/01.jpg) | ![Escolha de idioma](imagens/fotos/07.jpg) |
+| Tela inicial | Escolha de idioma |
 | ![Loja de armas](imagens/fotos/02.jpg) | ![Luta](imagens/fotos/09.jpg) |
 | Loja de armas | Luta |
 | ![Colônia das fadas](imagens/fotos/05.jpg) | ![Menu do jogo](imagens/fotos/08.jpg) |
